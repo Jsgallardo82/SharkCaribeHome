@@ -190,7 +190,6 @@ export default function Hero({ onRegister }) {
 
       <div className="hero__register">
         <div className="hero__register-row">
-          <p className="hero__support">{HERO.supportMessage}</p>
           <a
             className="btn hero__register-btn"
             href={TICKET_URL}
