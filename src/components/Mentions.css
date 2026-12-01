@@ -1,0 +1,102 @@
+.mentions {
+  color: var(--color-white);
+  background: #070912;
+  padding-block: 0.5rem clamp(3rem, 7vw, 5rem);
+}
+
+.mentions__inner {
+  width: min(100%, 980px);
+  margin-inline: auto;
+}
+
+.mentions__header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.mentions__eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 220, 140, 0.9);
+}
+
+.mentions__title {
+  margin: 0;
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.mentions__list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+}
+
+.mentions__card {
+  margin: 0;
+  padding: 1.1rem 1.15rem 1.15rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.mentions__card:first-child {
+  grid-column: 1 / -1;
+}
+
+.mentions__label {
+  margin: 0 0 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mentions__ventures {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+}
+
+.mentions__ventures li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.75rem 0.28rem 0.28rem;
+  border-radius: 999px;
+  background: rgba(255, 215, 106, 0.12);
+  border: 1px solid rgba(255, 215, 106, 0.28);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.mentions__ventures img {
+  width: 36px;
+  height: 36px;
+  padding: 0.2rem;
+  border-radius: 999px;
+  background: #fff;
+  object-fit: contain;
+  box-sizing: border-box;
+}
+
+@media (max-width: 720px) {
+  .mentions__list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -118,24 +118,6 @@ export default function Prizes() {
         <p className="prizes__allies">
           <span aria-hidden="true">🎁</span> {PRIZES.alliesNote}
         </p>
-
-        <div className="prizes__mentions">
-          <h3 className="prizes__mentions-title">
-            <span aria-hidden="true">✨</span> {PRIZES.mentionsTitle}
-          </h3>
-          <ul className="prizes__mentions-list">
-            {PRIZES.mentions.map((item, i) => (
-              <li
-                key={item.label}
-                className="prizes__mention"
-                style={{ '--mention-i': i }}
-              >
-                <span aria-hidden="true">{item.emoji}</span>
-                {item.label}
-              </li>
-            ))}
-          </ul>
-        </div>
       </div>
     </section>
   )

@@ -1,0 +1,239 @@
+.winners {
+  position: relative;
+  color: var(--color-white);
+  background: #070912;
+  padding-block: clamp(2.5rem, 6vw, 4.5rem) 1.25rem;
+}
+
+.winners__inner {
+  width: min(100%, 980px);
+  margin-inline: auto;
+}
+
+.winners__header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.winners__eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 220, 140, 0.9);
+}
+
+.winners__title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.winners__stage {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  border-radius: 1.15rem;
+  overflow: hidden;
+  background: #10182e;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.winners__photo {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: min(72vh, 640px);
+  height: auto;
+  object-fit: contain;
+  background: #0c1224;
+}
+
+.winners__thumbs {
+  display: flex;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.2rem;
+}
+
+.winners__thumb {
+  flex: 0 0 92px;
+  height: 68px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  background: #10182e;
+  cursor: pointer;
+}
+
+.winners__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.winners__thumb.is-active {
+  border-color: #ffd76a;
+}
+
+.winners__podium {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 1.35rem 0 0;
+  padding: 0;
+  align-items: end;
+}
+
+.winners__place {
+  margin: 0;
+  padding: 1.15rem 0.9rem 1.05rem;
+  text-align: center;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.winners__place--gold {
+  padding: 1.9rem 1rem 1.55rem;
+  border: 2px solid #ffe7a3;
+  background: linear-gradient(180deg, #ffe7a8 0%, #f0b429 58%, #c8880d 100%);
+  color: #1a1204;
+  box-shadow: 0 20px 42px rgba(240, 180, 41, 0.38);
+  transform: translateY(-0.85rem);
+}
+
+.winners__place--silver {
+  border-color: #d5deea;
+  background: linear-gradient(180deg, #f4f7fb 0%, #c5d0de 100%);
+  color: #1c2433;
+}
+
+.winners__place--bronze {
+  padding: 0.95rem 0.8rem 0.9rem;
+  border-color: #e2b184;
+  background: linear-gradient(180deg, #f3c9a4 0%, #c17a45 100%);
+  color: #2a160c;
+}
+
+.winners__place--gold .winners__place-label,
+.winners__place--gold .winners__name,
+.winners__place--gold .winners__amount,
+.winners__place--silver .winners__place-label,
+.winners__place--silver .winners__name,
+.winners__place--silver .winners__amount,
+.winners__place--bronze .winners__place-label,
+.winners__place--bronze .winners__name,
+.winners__place--bronze .winners__amount {
+  color: inherit;
+}
+
+.winners__place--gold .winners__venture {
+  color: #6a4300;
+}
+
+.winners__place--silver .winners__venture {
+  color: #3d4d66;
+}
+
+.winners__place--bronze .winners__venture {
+  color: #5c3014;
+}
+
+.winners__place--gold .winners__name {
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+}
+
+.winners__place--gold .winners__amount {
+  font-size: 1.15rem;
+}
+
+.winners__place--bronze .winners__name {
+  font-size: 1rem;
+}
+
+.winners__place--gold .winners__logo {
+  width: 118px;
+  height: 92px;
+}
+
+.winners__place--silver .winners__logo {
+  width: 86px;
+  height: 66px;
+}
+
+.winners__place--bronze .winners__logo {
+  width: 74px;
+  height: 56px;
+}
+
+.winners__logo {
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 72px;
+  margin: 0.15rem auto 0.7rem;
+  padding: 0.4rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.winners__logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.winners__place-label {
+  margin: 0 0 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.winners__name {
+  margin: 0;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.winners__venture {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffd76a;
+}
+
+.winners__amount {
+  margin: 0.45rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (max-width: 720px) {
+  .winners__podium {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .winners__place--gold {
+    order: -1;
+    transform: none;
+  }
+}

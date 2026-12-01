@@ -9,6 +9,8 @@ import Judges from './components/Judges.jsx'
 // import PitchRound from './components/PitchRound.jsx'
 import FinalRound from './components/FinalRound.jsx'
 import Prizes from './components/Prizes.jsx'
+import Winners from './components/Winners.jsx'
+import Mentions from './components/Mentions.jsx'
 import About from './components/About.jsx'
 // import Editions from './components/Editions.jsx'
 // import Sponsors from './components/Sponsors.jsx'
@@ -142,6 +144,8 @@ export default function App() {
       <Navbar onRegister={openRegister} />
       <main>
         <Hero onRegister={openRegister} />
+        <Winners />
+        <Mentions />
         <Agenda />
         <About />
         {/* Aliados también aquí arriba, además del cierre antes del footer.

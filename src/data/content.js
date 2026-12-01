@@ -1066,6 +1066,89 @@ export const PRIZES = {
   ],
 }
 
+/* Ganadores de la Gran Final. Las fotos son del podio, en /public/premios. */
+export const WINNERS = {
+  eyebrow: 'Gran Final',
+  title: 'Ganadores',
+  places: [
+    {
+      place: '1er lugar',
+      name: 'Joaquín de la Peña',
+      venture: 'Optimaizer',
+      amount: '$5.000.000',
+      tier: 'gold',
+    },
+    {
+      place: '2do lugar',
+      name: 'Luis Castro',
+      venture: 'Menube',
+      amount: '$2.000.000',
+      tier: 'silver',
+    },
+    {
+      place: '3er lugar',
+      name: 'Irma Lucia Acosta',
+      venture: 'Lynka.io',
+      amount: '$1.000.000',
+      tier: 'bronze',
+    },
+  ],
+  photos: [
+    {
+      src: '/premios/WhatsApp Image 2026-11-27 at 11.03.27 AM.jpeg',
+      alt: 'Joaquín de la Peña, Luis Castro e Irma Lucia Acosta con los cheques del primer, segundo y tercer lugar',
+    },
+    {
+      src: '/premios/WhatsApp Image 2026-11-27 at 11.03.24 AM (1).jpeg',
+      alt: 'Ganadores del Pitch Competition celebrando en el escenario',
+    },
+    {
+      src: '/premios/WhatsApp Image 2026-11-27 at 11.03.24 AM.jpeg',
+      alt: 'Ganadores del primer, segundo y tercer lugar junto al jurado',
+    },
+    {
+      src: '/premios/WhatsApp Image 2026-11-27 at 11.02.32 AM.jpeg',
+      alt: 'Entrega del cheque de tercer lugar en el escenario',
+    },
+    {
+      src: '/premios/WhatsApp Image 2026-11-27 at 11.03.24 AM (2).jpeg',
+      alt: 'Participantes y ganadores de la Gran Final',
+    },
+  ],
+}
+
+export const SPECIAL_MENTIONS = {
+  eyebrow: 'Gran Final',
+  title: 'Menciones especiales',
+  categories: [
+    {
+      label: 'Innovación',
+      emoji: '💡',
+      ventures: ['Lynka.io', 'CVCAR', 'Hey Eva', 'Optimaizer', 'FerreIA', 'Menube'],
+    },
+    {
+      label: 'Sostenibilidad',
+      emoji: '🌱',
+      ventures: ['Alora', 'KEFP', 'El Taller de Ingrid'],
+    },
+    {
+      label: 'Tradición',
+      emoji: '🧵',
+      ventures: ['Max Luxe'],
+    },
+    {
+      label: 'Turismo',
+      emoji: '🌴',
+      ventures: ['MITO'],
+    },
+    {
+      label: 'Impacto social',
+      emoji: '🤝',
+      ventures: ['Tu Ayuda Doméstica', 'Origen Quilleros'],
+    },
+  ],
+}
+
 /* Jurados — foto en /public/jurados/; el nombre va en la foto.
    name se usa solo para accesibilidad (alt / aria). */
 export const JUDGES = [
